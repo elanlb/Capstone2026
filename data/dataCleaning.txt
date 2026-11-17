@@ -1,0 +1,13 @@
+Have different oldest years:
+A5 by 1
+A7 by 1
+D2 by 1
+E2 by 1
+E5 by 1
+E10 by 1
+G1 by 1
+G9 by 1
+
+Missing:
+D1W
+E8W--on purpose
