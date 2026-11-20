@@ -4,7 +4,7 @@ require(knitr)
 require(xlsx)
 
 # read the Tucson file from data
-rwlData <- read.rwl("data/measured_cleaned_11-16.txt")
+rwlData <- read.rwl("data/measured_cleaned_11-17.txt")
 
 # calculate diameters from each column's ring widths
 # each column has the function applied to it
@@ -42,7 +42,3 @@ dia_avg <- as.data.frame(lapply(cookie_groups, function(cols) {
 # transpose the data and reverse the columns (years) so they are new to old
 stemdata_out <- rev(as.data.frame(t(dia_avg)))
 write.xlsx2(stemdata_out, file = "data/stemdata_out.xlsx")
-
-
-stemgrowth <- stemanalysism(xtree = 1, stemgrowth = TRUE, stemdata = stem_data)
-knitr::kable(stemgrowth)
